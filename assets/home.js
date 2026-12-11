@@ -1,4 +1,4 @@
-/* NimblCut home: scroll reveal, scroll-linked hero video, sound toggle. No tracking. */
+/* NimblCut home: scroll reveal, scroll-linked hero video. No tracking. */
 (function () {
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var root = document.documentElement;
@@ -18,7 +18,6 @@
   var section = document.getElementById("video-scroll");
   var stage = section && section.querySelector(".video-stage");
   var video = document.getElementById("hero-video");
-  var pill = document.getElementById("sound-pill");
   var ticking = false;
   function update() {
     ticking = false;
@@ -49,15 +48,6 @@
         });
       }, { threshold: 0.05 }).observe(video);
     }
-  }
-  if (pill && video) {
-    pill.addEventListener("click", function () {
-      var willUnmute = video.muted;
-      video.muted = !willUnmute;
-      if (willUnmute) { video.volume = 0.9; var pr = video.play(); if (pr && pr.catch) pr.catch(function () {}); }
-      pill.setAttribute("aria-pressed", willUnmute ? "true" : "false");
-      pill.querySelector(".label").textContent = willUnmute ? "Sound on" : "Sound off";
-    });
   }
 
   /* Gentle parallax on phones */
