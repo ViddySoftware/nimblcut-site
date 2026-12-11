@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08090C">
   <title>Support — NimblCut</title>
   <meta name="description" content="Help and FAQ for NimblCut, the video speed editor for iPhone and iPad.">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -11,20 +12,21 @@
   <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="../">
-        <img class="icon" src="../assets/icon.svg" width="36" height="36" alt="">
-        <span class="wordmark">Ni<span class="mbl">mbl</span>Cut</span>
+    <header class="nav-bar">
+    <div class="nav-inner">
+      <a class="brand" href="../" aria-label="NimblCut home">
+        <img class="brand-mark" src="../assets/img/logo-phone.svg" alt="" width="21" height="30">
+        <img class="brand-word" src="../assets/img/wordmark.svg" alt="NimblCut" width="80" height="21">
       </a>
-      <nav class="nav" aria-label="Primary">
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../#overview">Overview</a>
+        <a href="../#features">Features</a>
+        <a href="../#pricing">Pricing</a>
         <a href="../support/">Support</a>
-        <a href="../privacy/">Privacy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
       </nav>
+      <a class="btn-pill" href="https://apps.apple.com/app/id6843826535" data-download>Download</a>
     </div>
   </header>
-  <div class="speedbar" aria-hidden="true"></div>
 
   <main class="wrap">
     <h1>NimblCut Support</h1>
@@ -37,7 +39,7 @@
     <p>Yes. You can download NimblCut and use Auto, music and voiceover for free. Free exports include a small NimblCut watermark and are limited to 1080p. Free covers up to 3 clips per video and output lengths from 45 seconds to 3 minutes.</p>
 
     <h3>What does NimblCut Pro include?</h3>
-    <p>NimblCut Pro is a one-time purchase. There is no subscription. It removes the watermark and adds up to 20 clips, output videos from 5 seconds to 2 hours long, trim for each clip, 4K export, and Fit or Fill for clips with different shapes. The price is shown in the app and is charged by Apple.</p>
+    <p>NimblCut Pro is a one-time purchase. There is no subscription. It removes the watermark and adds up to 20 clips, output videos from 5 seconds to 2 hours long, and 4K export. Trim for each clip and Fit or Fill framing are free. The price is shown in the app and is charged by Apple.</p>
 
     <h3>How do I restore a purchase?</h3>
     <p>Open Settings (the gear on any main screen) and tap <strong>Restore purchases</strong>. You can also tap <strong>Restore</strong> on the Pro paywall. Use the same Apple ID you used to buy Pro. If nothing is found, the app will say so. You can also redeem an offer code from Settings or the paywall.</p>
@@ -65,7 +67,7 @@
     <p>If Photos access to save is off, use <strong>Save to Files</strong> on the result screen, or turn on access in iOS Settings &gt; NimblCut. NimblCut asks to save only when you export. It never deletes your original videos.</p>
 
     <h3>My video looks stretched, or has bars at the edges</h3>
-    <p>Free always uses Fit, which keeps the whole frame and may add bars. Fill (a smart crop) is a Pro feature. You can also pick horizontal, vertical or square, or the Social preset, before you export.</p>
+    <p>Fit keeps the whole frame and may add bars. Fill zooms in to fill the screen. Both are free, so choose whichever looks best. You can also pick horizontal, vertical or square, or the Social preset, before you export.</p>
 
     <h3>A clip will not import</h3>
     <p>Videos in Photos are read where they are; iCloud videos need to finish downloading, and NimblCut should stay open while they do. AVI files are converted first. A clip that cannot be read is skipped. If a source was deleted from Photos, relink it or delete it from the project before you export. If Photos read access is off, you can still import from Files.</p>
@@ -79,8 +81,8 @@
     <p>Email <a href="mailto:support@nimblcut.com">support@nimblcut.com</a> with a short description of the problem, and your device and iOS version if you can. From Settings you can start an email with that information already filled in. You may optionally attach a small diagnostics log. Nothing is attached automatically: you will see the attachment in the Mail compose sheet before you send. The log has no videos.</p>
     <p>NimblCut is made by Vid.</p>
   </main>
-  <footer class="site-footer">
-    <div class="wrap">
+    <footer class="site-footer">
+    <div class="wrap-wide">
       <nav aria-label="Footer">
         <a href="../">Home</a>
         <a href="../support/">Support</a>
@@ -89,8 +91,10 @@
         <a href="mailto:support@nimblcut.com">support@nimblcut.com</a>
       </nav>
       <p>Made by Vid. This site does not use cookies, analytics or ad trackers.</p>
+      <p>App Store is a service mark of Apple Inc.</p>
     </div>
   </footer>
 
+  <script src="../assets/site.js"></script>
 </body>
 </html>

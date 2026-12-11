@@ -2,62 +2,253 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08090C">
   <title>NimblCut — Hours of footage in minutes</title>
-  <meta name="description" content="Turn long footage into a short video. Pick a length and Auto speeds up the slow parts and skips the dull ones. Free to try. Nothing leaves your device.">
+  <meta name="description" content="NimblCut condenses long videos into one short video at the length you choose, with Auto smart speed. Free on iPhone and iPad. Nothing leaves your device.">
+  <meta name="apple-itunes-app" content="app-id=6843826535">
+  <meta property="og:title" content="NimblCut — Hours of footage in minutes">
+  <meta property="og:description" content="NimblCut condenses long videos into one short video at the length you choose, with Auto smart speed. Free on iPhone and iPad. Nothing leaves your device.">
+  <meta property="og:image" content="https://nimblcut.com/assets/nimblcut-hero-poster.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="assets/site.css">
+  <link rel="preload" as="image" href="assets/nimblcut-hero-poster.jpg">
+  <link rel="stylesheet" href="assets/home.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="./">
-        <img class="icon" src="assets/icon.svg" width="36" height="36" alt="">
-        <span class="wordmark">Ni<span class="mbl">mbl</span>Cut</span>
+  <header class="nav-bar">
+    <div class="nav-inner">
+      <a class="brand" href="./" aria-label="NimblCut home">
+        <img class="brand-mark" src="assets/img/logo-phone.svg" alt="" width="21" height="30">
+        <img class="brand-word" src="assets/img/wordmark.svg" alt="NimblCut" width="80" height="21">
       </a>
-      <nav class="nav" aria-label="Primary">
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
         <a href="support/">Support</a>
-        <a href="privacy/">Privacy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
       </nav>
+      <a class="btn-pill" href="https://apps.apple.com/app/id6843826535" data-download>Download</a>
     </div>
   </header>
-  <div class="speedbar" aria-hidden="true"></div>
 
-  <main class="wrap">
-    <h1>Hours of footage in, a short video out.</h1>
-    <p class="lede">NimblCut turns long recordings into a short video at the length you choose, and it runs entirely on your iPhone or iPad.</p>
-    <p class="badge" role="status">Coming soon on the App Store</p>
-    <p>Turn long footage into a short video. Pick a length and Auto speeds up the slow parts and skips the dull ones. Free to try. Nothing leaves your device.</p>
+  <main>
+    <section class="hero" id="overview">
+      <div class="eyebrow reveal"><i></i> Free on iPhone &amp; iPad</div>
+      <h1 class="reveal" style="--d:.08s">Hours of footage. <span class="grad">Minutes</span> of video.</h1>
+      <p class="sub reveal" style="--d:.16s">Pick a length. NimblCut condenses up to 20 long clips into one short video, speeding up the slow parts and skipping the dull ones. All on your device.</p>
+      <div class="hero-cta reveal" style="--d:.24s">
+        <a class="btn-pill lg" href="https://apps.apple.com/app/id6843826535" data-download>Download</a>
+        <a class="btn-ghost" href="#features">See what’s inside <span aria-hidden="true">›</span></a>
+      </div>
+    </section>
 
-    <h2>How it works</h2>
-    <ol class="steps">
-      <li>Add videos from Photos or Files.</li>
-      <li>Pick a length with the length slider.</li>
-      <li>Let Auto do the hard part, or take control of the speed yourself.</li>
-      <li>Export and save to Photos or share.</li>
-    </ol>
+    <section class="video-scroll" id="video-scroll" aria-label="NimblCut preview video">
+      <div class="video-sticky">
+        <div class="video-stage">
+          <div class="video-glow" aria-hidden="true"></div>
+          <div class="video-frame">
+            <video id="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/nimblcut-hero-poster.jpg" aria-label="NimblCut turning long timelapse footage into short videos on an iPhone">
+              <source src="assets/nimblcut-hero-web.mp4" type="video/mp4">
+            </video>
+          </div>
+          <button class="sound-pill" id="sound-pill" type="button" aria-pressed="false" aria-label="Toggle video sound">
+            <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="m16 9 5 6M21 9l-5 6"/></svg>
+            <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+            <span class="label">Sound off</span>
+          </button>
+        </div>
+      </div>
+    </section>
 
-    <h2>Pick a length, get that length</h2>
-    <p>Set the finished length and NimblCut works out the rest. The length slider and the speed slider are color-coded green, orange and red, so you can see at a glance how hard the footage is being squeezed.</p>
-    <p>Turn Auto on and NimblCut varies the speed a little around a base speed and makes many short skips through the dull moments, so the highlights stay. Or turn Auto off and lock a speed from 2x to 100x.</p>
+    <div id="features"></div>
 
-    <h2>Music and voiceover</h2>
-    <p>Add your own music from Files, use a royalty-free track from the built-in library, or export with no music. Record a voiceover over the sped-up preview. The microphone is only used while you record.</p>
+    <!-- 1. Condense -->
+    <section class="feature" style="--glow:rgba(34,197,94,.7)">
+      <div class="wide">
+        <div class="feature-text">
+          <p class="kicker k-green reveal">Condense</p>
+          <h2 class="reveal" style="--d:.06s">Hours in.<br>Minutes out.</h2>
+          <p class="lead reveal" style="--d:.12s">Add your clips, pick the finished length, and NimblCut squeezes everything to fit. The sliders are color-coded green, amber and red so you can see how hard the footage is being squeezed.</p>
+          <div class="chips reveal" style="--d:.18s">
+            <span class="chip"><b>1–3 clips</b> <em class="tag-free">Free</em></span>
+            <span class="chip"><b>45 s – 3 min</b> <em class="tag-free">Free</em></span>
+            <span class="chip"><b>Up to 20 clips</b> <em class="tag-pro">Pro</em></span>
+            <span class="chip"><b>5 s – 2 h</b> <em class="tag-pro">Pro</em></span>
+          </div>
+        </div>
+        <div class="feature-visual">
+          <div class="stack">
+            <figure class="phone reveal" style="--d:0s" data-parallax="0.05"><img src="assets/img/iphone-02-add-videos.webp" width="720" height="1560" loading="lazy" alt="NimblCut Add videos screen with three clips from an alpine road drive"></figure>
+            <figure class="phone reveal" style="--d:0.12s" data-parallax="-0.04"><img src="assets/img/iphone-01-speed-length.webp" width="720" height="1560" loading="lazy" alt="NimblCut Speed and Length screen with the length slider set to 45 seconds"></figure>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <h2>Private by design</h2>
-    <p>No account. No sign-in. No uploads. No ads. NimblCut does not collect your data. Location data is removed from exports by default.</p>
+    <!-- 2. Auto smart speed -->
+    <section class="feature flip" style="--glow:rgba(245,158,11,.7)">
+      <div class="wide">
+        <div class="feature-text">
+          <p class="kicker k-amber reveal">Auto smart speed</p>
+          <h2 class="reveal" style="--d:.06s">Auto does the hard part.</h2>
+          <p class="lead reveal" style="--d:.12s">Turn Auto on and NimblCut ramps the speed around a base speed you choose, with many short skips through the dull moments so the highlights stay.</p>
+          <div class="mini-grid">
+            <div class="mini reveal" style="--d:.16s"><h3><span class="dot" style="background:var(--amber)"></span>Auto smart ramps</h3><p>Speed varies around your base speed and skips the boring stretches.</p></div>
+            <div class="mini reveal" style="--d:.22s"><h3><span class="dot" style="background:var(--red)"></span>Base speed</h3><p>Or turn Auto off and lock a speed from 2× to 100×.</p></div>
+            <div class="mini reveal" style="--d:.28s"><h3><span class="dot" style="background:var(--green)"></span>Trim each clip <em class="chip-free tag-free" style="font-size:.68rem;font-style:normal;font-weight:600;padding:2px 8px;border-radius:999px">Free</em></h3><p>Drag the handles to keep just the part you want.</p></div>
+            <div class="mini reveal" style="--d:.34s"><h3><span class="dot" style="background:var(--sky)"></span>Fit or Fill <em class="tag-free" style="font-size:.68rem;font-style:normal;font-weight:600;padding:2px 8px;border-radius:999px">Free</em></h3><p>Keep the whole frame, or zoom to fill the screen.</p></div>
+          </div>
+        </div>
+        <div class="feature-visual">
+          <div class="stack single"><figure class="phone reveal" style="--d:0s" data-parallax="0.05"><img src="assets/img/iphone-01-speed-length.webp" width="720" height="1560" loading="lazy" alt="NimblCut Speed and Length screen showing the Auto switch and base speed slider"></figure></div>
+        </div>
+      </div>
+    </section>
 
-    <div class="card">
-      <h2 style="margin-top:0">Free to try. One-time Pro unlock.</h2>
-      <p>Download NimblCut and use Auto, music and voiceover for free. Free exports include a small NimblCut watermark and are limited to 1080p, up to 3 clips, and output lengths from 45 seconds to 3 minutes.</p>
-      <p>NimblCut Pro is a one-time purchase. There is no subscription. It removes the watermark and adds up to 20 clips, output videos from 5 seconds to 2 hours long, trim for each clip, 4K export, and Fit or Fill.</p>
-    </div>
+    <!-- 3. Music & voiceover -->
+    <section class="feature" style="--glow:rgba(56,189,248,.7)">
+      <div class="wide">
+        <div class="feature-text">
+          <p class="kicker k-sky reveal">Music &amp; voiceover</p>
+          <h2 class="reveal" style="--d:.06s">Add a soundtrack. Or your voice.</h2>
+          <p class="lead reveal" style="--d:.12s">Watch the sped-up preview and narrate over it live. Balance everything with independent volume sliders.</p>
+          <ul class="ticks reveal" style="--d:.18s;--c:var(--sky)">
+            <li><div><b>Built-in royalty-free tracks</b></div></li>
+            <li><div><b>Your own music</b> <span>from Files</span></div></li>
+            <li><div><b>Live voiceover</b> <span>recorded as you watch the preview</span></div></li>
+            <li><div><b>Independent volume</b> <span>for voice, music and original audio</span></div></li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="stack">
+            <figure class="phone reveal" style="--d:0s" data-parallax="0.05"><img src="assets/img/iphone-03-music.webp" width="720" height="1560" loading="lazy" alt="NimblCut Music screen with Library tab and Funky Pop selected"></figure>
+            <figure class="phone reveal" style="--d:0.12s" data-parallax="-0.04"><img src="assets/img/iphone-04-voiceover.webp" width="720" height="1560" loading="lazy" alt="NimblCut recording a voiceover over the sped-up preview"></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Export & privacy -->
+    <section class="feature flip" style="--glow:rgba(239,68,68,.6)">
+      <div class="wide">
+        <div class="feature-text">
+          <p class="kicker k-red reveal">Export &amp; privacy</p>
+          <h2 class="reveal" style="--d:.06s">Yours alone. Never uploaded.</h2>
+          <p class="lead reveal" style="--d:.12s">Export vertical, horizontal or square. Everything is processed on your iPhone or iPad. No account, no uploads, no tracking.</p>
+          <div class="chips reveal" style="--d:.18s">
+            <span class="chip"><b>Vertical · Horizontal · Square</b></span>
+            <span class="chip"><b>1080p</b> <em class="tag-free">Free</em></span>
+            <span class="chip"><b>4K HEVC</b> <em class="tag-pro">Pro</em></span>
+          </div>
+          <ul class="ticks reveal" style="--d:.26s;margin-top:22px;--c:var(--green)">
+            <li><div><b>Location removed</b> <span>GPS metadata is stripped from exports</span></div></li>
+            <li><div><b>100% on-device</b> <span>no account, no uploads, no tracking</span></div></li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="stack single"><figure class="phone reveal" style="--d:0s" data-parallax="0.05"><img src="assets/img/iphone-05-export.webp" width="720" height="1560" loading="lazy" alt="NimblCut Export screen with Vertical format, resolution and remove location data switch"></figure></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- iPad -->
+    <section class="band">
+      <div class="band-glow" aria-hidden="true"></div>
+      <div class="wide">
+        <p class="kicker k-sky reveal">iPhone &amp; iPad</p>
+        <h2 class="reveal" style="--d:.06s">Room to work on iPad.</h2>
+        <p class="lead reveal" style="--d:.12s">The same simple flow, stretched out on the big screen.</p>
+        <div class="ipad-row">
+          <figure class="ipad reveal" style="--d:.1s" data-parallax="0.04"><img src="assets/img/ipad-01-speed.webp" width="1100" height="1467" loading="lazy" alt="NimblCut Speed and Length on iPad"></figure>
+          <figure class="ipad reveal" style="--d:.22s" data-parallax="-0.03"><img src="assets/img/ipad-02-music.webp" width="1100" height="1467" loading="lazy" alt="NimblCut Music on iPad"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+      <div class="wide">
+        <div class="sec-head">
+          <p class="kicker k-green reveal">Pricing</p>
+          <h2 class="reveal" style="--d:.06s">Free to use. $9.99 to unlock.</h2>
+          <p class="reveal" style="--d:.12s">One purchase. No subscription. Ever.</p>
+        </div>
+        <div class="price-grid">
+          <article class="price-card reveal" style="--d:.1s">
+            <h3>Free</h3>
+            <div class="price">$0</div>
+            <p class="price-note">Everything you need to try it.</p>
+            <ul class="ticks" style="--c:var(--green)">
+              <li><div>Up to 3 clips</div></li>
+              <li><div>45 s – 3 min output</div></li>
+              <li><div>1080p export</div></li>
+              <li><div>Auto smart speed</div></li>
+              <li><div>Music &amp; voiceover</div></li>
+              <li><div>Fit or Fill framing</div></li>
+              <li><div>Trim each clip</div></li>
+              <li><div>Small NimblCut watermark</div></li>
+            </ul>
+            <a class="btn-pill lg" href="https://apps.apple.com/app/id6843826535" data-download>Download free</a>
+          </article>
+          <article class="price-card pro reveal" style="--d:.2s">
+            <span class="badge-pop">Pro</span>
+            <h3>NimblCut Pro</h3>
+            <div class="price">$9.99 <small>once</small></div>
+            <p class="price-note">One-time unlock. No subscription.</p>
+            <ul class="ticks" style="--c:var(--sky)">
+              <li><div><b>No watermark</b></div></li>
+              <li><div><b>Up to 20 clips</b></div></li>
+              <li><div><b>Videos up to 2 hours long</b> <span>(5 s – 2 h)</span></div></li>
+              <li><div><b>4K export</b></div></li>
+            </ul>
+            <a class="btn-pill lg" href="https://apps.apple.com/app/id6843826535" data-download>Download, then unlock</a>
+          </article>
+        </div>
+        <p class="price-foot reveal">Pro is bought in the app. The price is shown in the app and charged by Apple, and may vary by country.</p>
+      </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section class="roadmap">
+      <div class="wide">
+        <div class="sec-head">
+          <p class="kicker k-amber reveal">Coming next</p>
+          <h2 class="reveal" style="--d:.06s">More to come with Pro.</h2>
+          <p class="reveal" style="--d:.12s">Included in the one-time unlock. No extra charge.</p>
+        </div>
+        <div class="road-grid">
+          <article class="road-card reveal" style="--d:.1s;--rc:var(--green)">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="12" fill="#22C55E" fill-opacity=".16" stroke="#22C55E" stroke-opacity=".5"/><circle cx="24" cy="24" r="9" stroke="#22C55E" stroke-width="2.4"/><path d="M24 9v6M24 33v6M9 24h6M33 24h6" stroke="#22C55E" stroke-width="2.4" stroke-linecap="round"/><circle cx="24" cy="24" r="2.6" fill="#22C55E"/></svg>
+            <span class="soon">Coming</span>
+            <h3>Smart Action Detection</h3>
+            <p>Finds where the action is, so Pro Fit keeps the important part of the frame in view.</p>
+          </article>
+          <article class="road-card reveal" style="--d:.2s;--rc:var(--amber)">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="12" fill="#F59E0B" fill-opacity=".16" stroke="#F59E0B" stroke-opacity=".5"/><path d="M13 15l22 18M13 33l22-18" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/><circle cx="13" cy="15" r="3.6" stroke="#F59E0B" stroke-width="2.4"/><circle cx="13" cy="33" r="3.6" stroke="#F59E0B" stroke-width="2.4"/></svg>
+            <span class="soon">Coming</span>
+            <h3>Smart Cuts in Auto</h3>
+            <p>Auto will automatically cut the moments when the camera is repositioned, like a hand near the lens.</p>
+          </article>
+        </div>
+        <p class="road-foot reveal">These are in development. No release dates are promised.</p>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final">
+      <img class="mark reveal" src="assets/img/logo-phone.svg" alt="" width="58" height="84">
+      <h2 class="reveal" style="--d:.06s">Get NimblCut.</h2>
+      <p class="reveal" style="--d:.12s">Free on the App Store for iPhone and iPad.</p>
+      <a class="btn-pill lg reveal" style="--d:.18s" href="https://apps.apple.com/app/id6843826535" data-download>Download</a>
+    </section>
   </main>
+
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="wrap-wide">
       <nav aria-label="Footer">
         <a href="./">Home</a>
         <a href="support/">Support</a>
@@ -66,8 +257,10 @@
         <a href="mailto:support@nimblcut.com">support@nimblcut.com</a>
       </nav>
       <p>Made by Vid. This site does not use cookies, analytics or ad trackers.</p>
+      <p>App Store is a service mark of Apple Inc.</p>
     </div>
   </footer>
-
+  <script src="assets/site.js"></script>
+  <script src="assets/home.js"></script>
 </body>
 </html>
