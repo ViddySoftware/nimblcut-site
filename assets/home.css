@@ -126,6 +126,17 @@
 .road-card svg{display:block;width:46px;height:46px;margin-bottom:14px;position:relative;z-index:1}
 .road-foot{text-align:center;color:var(--muted);font-size:.9rem;margin-top:22px}
 
+/* ---------- Use-case links ---------- */
+.ways{padding:clamp(56px,8vw,100px) 22px 8px}
+.ways h2{margin:0 auto 28px;max-width:18ch;text-align:center;font-size:clamp(1.7rem,4vw,2.6rem);font-weight:800;letter-spacing:-.03em}
+.ways-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:980px;margin:0 auto}
+.ways-card{display:flex;flex-direction:column;gap:8px;padding:26px 24px;border-radius:24px;background:linear-gradient(165deg,var(--surface-2),var(--surface));border:1px solid var(--line);color:inherit;text-decoration:none;transition:transform .2s var(--ease),border-color .2s}
+.ways-card:hover{transform:translateY(-2px);border-color:rgba(56,189,248,.45);color:inherit;text-decoration:none}
+.js .ways-card.reveal.in:hover{transform:translateY(-2px)}
+.ways-card h3{margin:0;font-size:1.12rem;font-weight:600;color:#fff}
+.ways-card p{margin:0;color:var(--muted);font-size:.95rem}
+.ways-card:hover h3{color:var(--sky)}
+
 /* ---------- Final CTA ---------- */
 .final{position:relative;text-align:center;padding:clamp(90px,12vw,160px) 22px;overflow:hidden}
 .final::before{content:"";position:absolute;left:50%;top:50%;width:min(1000px,100%);height:520px;transform:translate(-50%,-50%);filter:blur(80px);opacity:.4;z-index:0;
@@ -138,7 +149,7 @@
 @media (max-width:900px){
   .feature .wide,.feature.flip .wide{grid-template-columns:1fr}
   .feature.flip .feature-text{order:0}
-  .price-grid,.road-grid{grid-template-columns:1fr}
+  .price-grid,.road-grid,.ways-grid{grid-template-columns:1fr}
 }
 @media (max-width:767px){
   .hero{padding-top:96px}
