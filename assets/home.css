@@ -14,7 +14,7 @@
 .hero h1{font-size:clamp(2.5rem,6.2vw,4.9rem);font-weight:800;margin:0 auto;max-width:15ch;letter-spacing:-.035em}
 .hero p.sub{max-width:40rem;margin:20px auto 0;font-size:clamp(1.05rem,2vw,1.35rem);color:var(--muted)}
 .hero-cta{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin-top:28px}
-.whats-new-banner{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 12px;max-width:min(720px,100%);margin:0 auto 18px;padding:8px 16px;border-radius:999px;border:1px solid rgba(52,211,153,.35);background:rgba(52,211,153,.1);color:#EDEFF4;text-decoration:none;font-size:.88rem;font-weight:600;letter-spacing:.01em}
+.whats-new-banner{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 12px;width:max-content;max-width:min(720px,100%);margin:0 auto 18px;padding:8px 16px;border-radius:999px;border:1px solid rgba(52,211,153,.35);background:rgba(52,211,153,.1);color:#EDEFF4;text-decoration:none;font-size:.88rem;font-weight:600;letter-spacing:.01em}
 .whats-new-banner:hover{border-color:rgba(52,211,153,.7);background:rgba(52,211,153,.16);color:#fff;text-decoration:none}
 .whats-new-banner span.muted{color:rgba(237,239,244,.78);font-weight:500}
 .faq-home{padding:clamp(56px,8vw,100px) 0 8px}

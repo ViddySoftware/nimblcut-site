@@ -12,7 +12,7 @@
   --smartcuts-art:#34D399;
   --ease:cubic-bezier(.2,.7,.2,1);
 }
-.smartcuts-art{color:var(--smartcuts-art)}
+.smartcuts-art,.ticks li .smartcuts-art{color:var(--smartcuts-art)}
 *{box-sizing:border-box}
 html{color-scheme:dark;scroll-behavior:smooth;scroll-padding-top:64px;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
