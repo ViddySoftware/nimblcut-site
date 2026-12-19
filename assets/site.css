@@ -12,7 +12,37 @@
   --smartcuts-art:#34D399;
   --ease:cubic-bezier(.2,.7,.2,1);
 }
-.smartcuts-art,.ticks li .smartcuts-art{color:var(--smartcuts-art)}
+.smartcuts-mark,
+.whats-new-banner .smartcuts-mark,
+.whats-new-banner span.muted .smartcuts-mark,
+.ticks li .smartcuts-mark,
+.ticks li b .smartcuts-mark,
+p .smartcuts-mark,
+h2 .smartcuts-mark,
+h3 .smartcuts-mark,
+th .smartcuts-mark,
+.lede .smartcuts-mark,
+.mini p .smartcuts-mark,
+.road-card p .smartcuts-mark,
+.sec-head p .smartcuts-mark,
+.wn-card p .smartcuts-mark{
+  font-weight:700;
+  color:#FFFFFF;
+  font-style:normal;
+}
+.smartcuts-art,
+.smartcuts-mark .smartcuts-art,
+.ticks li .smartcuts-art,
+.ticks li .smartcuts-mark .smartcuts-art,
+.whats-new-banner .smartcuts-art,
+.whats-new-banner span.muted .smartcuts-art,
+p .smartcuts-art,
+h2 .smartcuts-art,
+h3 .smartcuts-art,
+.lede .smartcuts-art{
+  color:#34D399;
+  font-weight:700;
+}
 *{box-sizing:border-box}
 html{color-scheme:dark;scroll-behavior:smooth;scroll-padding-top:64px;background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
