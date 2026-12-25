@@ -6,7 +6,7 @@ Static files for [nimblcut.com](https://nimblcut.com), ready to publish on **fre
 
 - `index.html` — home page
 - `whats-new-1-1/index.html` — What’s New in NimblCut 1.1
-- `support/index.html` and `privacy/index.html` — Support and Privacy, at `/support/` and `/privacy/`
+- `support/index.html`, `privacy/index.html`, and `accessibility/index.html` — Support, Privacy, and Accessibility, at `/support/`, `/privacy/`, and `/accessibility/`
 - Use-case landing pages under `/condense-long-video/`, `/timelapse-from-video/`, `/combine-videos-speed-up/`, `/road-trip-timelapse/`, `/speed-up-video-ipad/`, and `/no-subscription-video-speed-editor/`
 - `music-preview/index.html` — unlisted preview of HoliznaCC0 tracks (`noindex`, disallowed in `robots.txt`, not linked in the nav)
 - `assets/` — site CSS/JS, self-hosted Poppins (`assets/fonts/`, SIL Open Font License, `OFL.txt`), screenshots, and preview MP3s

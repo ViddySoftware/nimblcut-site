@@ -12,13 +12,18 @@
   <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="nav-bar">
     <div class="nav-inner">
       <a class="brand" href="../" aria-label="NimblCut home">
         <img class="brand-mark" src="../assets/img/logo-phone.svg" alt="" width="21" height="30">
         <img class="brand-word" src="../assets/img/wordmark.svg" alt="NimblCut" width="80" height="21">
       </a>
-      <nav class="nav-links" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary">
         <a href="../#overview">Overview</a>
         <a href="../#features">Features</a>
         <a href="../#pricing">Pricing</a>
@@ -29,88 +34,88 @@
     </div>
   </header>
 
-  <main class="wrap">
+  <main id="main-content" tabindex="-1" class="wrap">
     <h1>Launch music library preview</h1>
     <p class="lede">This page is unlisted. NimblCut 1.1 includes 72 free royalty-free CC0 tracks by HoliznaCC0 across 8 categories, via Free Music Archive. The eight tracks below are a short preview from that library.</p>
     <p>These preview tracks are by HoliznaCC0 and are licensed under a <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a> license, confirmed on both the Free Music Archive track page and the composer’s <a href="https://holiznacc0.bandcamp.com/">Bandcamp profile</a>. CC0 does not require credit; titles and the composer are listed here as a courtesy.</p>
     <article class="track">
       <h2>Happy Dance</h2>
       <p class="by">HoliznaCC0 · Upbeat · 2:35</p>
-      <audio controls preload="none" src="../assets/music/happy-dance.mp3">Your browser does not support audio playback. <a href="../assets/music/happy-dance.mp3">Download the MP3</a>.</audio>
+      <audio controls preload="none" src="../assets/music/happy-dance.mp3" aria-label="Play Happy Dance">Your browser does not support audio playback. <a href="../assets/music/happy-dance.mp3">Download the MP3</a>.</audio>
       <p class="links">
-        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>
-        <a href="https://freemusicarchive.org/music/holiznacc0/power-pop/happy-dance-2/">Source on Free Music Archive</a>
-        <a href="https://holiznacc0.bandcamp.com/">Composer site</a>
+        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal license for Happy Dance</a>
+        <a href="https://freemusicarchive.org/music/holiznacc0/power-pop/happy-dance-2/">Happy Dance on Free Music Archive</a>
+        <a href="https://holiznacc0.bandcamp.com/">HoliznaCC0 Bandcamp profile for Happy Dance</a>
       </p>
     </article>
     <article class="track">
       <h2>Funky Pop</h2>
       <p class="by">HoliznaCC0 · Upbeat · 2:22</p>
-      <audio controls preload="none" src="../assets/music/funky-pop.mp3">Your browser does not support audio playback. <a href="../assets/music/funky-pop.mp3">Download the MP3</a>.</audio>
+      <audio controls preload="none" src="../assets/music/funky-pop.mp3" aria-label="Play Funky Pop">Your browser does not support audio playback. <a href="../assets/music/funky-pop.mp3">Download the MP3</a>.</audio>
       <p class="links">
-        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>
-        <a href="https://freemusicarchive.org/music/holiznacc0/power-pop/funky-pop/">Source on Free Music Archive</a>
-        <a href="https://holiznacc0.bandcamp.com/">Composer site</a>
+        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal license for Funky Pop</a>
+        <a href="https://freemusicarchive.org/music/holiznacc0/power-pop/funky-pop/">Funky Pop on Free Music Archive</a>
+        <a href="https://holiznacc0.bandcamp.com/">HoliznaCC0 Bandcamp profile for Funky Pop</a>
       </p>
     </article>
     <article class="track">
       <h2>Morning Coffee</h2>
       <p class="by">HoliznaCC0 · Chill · 3:11</p>
-      <audio controls preload="none" src="../assets/music/morning-coffee.mp3">Your browser does not support audio playback. <a href="../assets/music/morning-coffee.mp3">Download the MP3</a>.</audio>
+      <audio controls preload="none" src="../assets/music/morning-coffee.mp3" aria-label="Play Morning Coffee">Your browser does not support audio playback. <a href="../assets/music/morning-coffee.mp3">Download the MP3</a>.</audio>
       <p class="links">
-        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>
-        <a href="https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/morning-coffee/">Source on Free Music Archive</a>
-        <a href="https://holiznacc0.bandcamp.com/">Composer site</a>
+        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal license for Morning Coffee</a>
+        <a href="https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/morning-coffee/">Morning Coffee on Free Music Archive</a>
+        <a href="https://holiznacc0.bandcamp.com/">HoliznaCC0 Bandcamp profile for Morning Coffee</a>
       </p>
     </article>
     <article class="track">
       <h2>Something In the Air</h2>
       <p class="by">HoliznaCC0 · Chill · 2:11</p>
-      <audio controls preload="none" src="../assets/music/something-in-the-air.mp3">Your browser does not support audio playback. <a href="../assets/music/something-in-the-air.mp3">Download the MP3</a>.</audio>
+      <audio controls preload="none" src="../assets/music/something-in-the-air.mp3" aria-label="Play Something In the Air">Your browser does not support audio playback. <a href="../assets/music/something-in-the-air.mp3">Download the MP3</a>.</audio>
       <p class="links">
-        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>
-        <a href="https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/something-in-the-air/">Source on Free Music Archive</a>
-        <a href="https://holiznacc0.bandcamp.com/">Composer site</a>
+        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal license for Something In the Air</a>
+        <a href="https://freemusicarchive.org/music/holiznacc0/lo-fi-and-chill/something-in-the-air/">Something In the Air on Free Music Archive</a>
+        <a href="https://holiznacc0.bandcamp.com/">HoliznaCC0 Bandcamp profile for Something In the Air</a>
       </p>
     </article>
     <article class="track">
       <h2>VST guitar</h2>
       <p class="by">HoliznaCC0 · Acoustic · 1:49</p>
-      <audio controls preload="none" src="../assets/music/vst-guitar.mp3">Your browser does not support audio playback. <a href="../assets/music/vst-guitar.mp3">Download the MP3</a>.</audio>
+      <audio controls preload="none" src="../assets/music/vst-guitar.mp3" aria-label="Play VST guitar">Your browser does not support audio playback. <a href="../assets/music/vst-guitar.mp3">Download the MP3</a>.</audio>
       <p class="links">
-        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>
-        <a href="https://freemusicarchive.org/music/holiznacc0/background-music/vst-guitar/">Source on Free Music Archive</a>
-        <a href="https://holiznacc0.bandcamp.com/">Composer site</a>
+        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal license for VST guitar</a>
+        <a href="https://freemusicarchive.org/music/holiznacc0/background-music/vst-guitar/">VST guitar on Free Music Archive</a>
+        <a href="https://holiznacc0.bandcamp.com/">HoliznaCC0 Bandcamp profile for VST guitar</a>
       </p>
     </article>
     <article class="track">
       <h2>2 (jazz)</h2>
       <p class="by">HoliznaCC0 · Acoustic · 2:44</p>
-      <audio controls preload="none" src="../assets/music/2-jazz.mp3">Your browser does not support audio playback. <a href="../assets/music/2-jazz.mp3">Download the MP3</a>.</audio>
+      <audio controls preload="none" src="../assets/music/2-jazz.mp3" aria-label="Play 2 (jazz)">Your browser does not support audio playback. <a href="../assets/music/2-jazz.mp3">Download the MP3</a>.</audio>
       <p class="links">
-        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>
-        <a href="https://freemusicarchive.org/music/holiznacc0/busted-guitar-jazz/2-jazz/">Source on Free Music Archive</a>
-        <a href="https://holiznacc0.bandcamp.com/">Composer site</a>
+        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal license for 2 (jazz)</a>
+        <a href="https://freemusicarchive.org/music/holiznacc0/busted-guitar-jazz/2-jazz/">2 (jazz) on Free Music Archive</a>
+        <a href="https://holiznacc0.bandcamp.com/">HoliznaCC0 Bandcamp profile for 2 (jazz)</a>
       </p>
     </article>
     <article class="track">
       <h2>A Small Town On Pluto (Composed)</h2>
       <p class="by">HoliznaCC0 · Cinematic · 3:50</p>
-      <audio controls preload="none" src="../assets/music/a-small-town-on-pluto-composed.mp3">Your browser does not support audio playback. <a href="../assets/music/a-small-town-on-pluto-composed.mp3">Download the MP3</a>.</audio>
+      <audio controls preload="none" src="../assets/music/a-small-town-on-pluto-composed.mp3" aria-label="Play A Small Town On Pluto (Composed)">Your browser does not support audio playback. <a href="../assets/music/a-small-town-on-pluto-composed.mp3">Download the MP3</a>.</audio>
       <p class="links">
-        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>
-        <a href="https://freemusicarchive.org/music/holiznacc0/background-music/a-small-town-on-pluto-composed/">Source on Free Music Archive</a>
-        <a href="https://holiznacc0.bandcamp.com/">Composer site</a>
+        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal license for A Small Town On Pluto (Composed)</a>
+        <a href="https://freemusicarchive.org/music/holiznacc0/background-music/a-small-town-on-pluto-composed/">A Small Town On Pluto (Composed) on Free Music Archive</a>
+        <a href="https://holiznacc0.bandcamp.com/">HoliznaCC0 Bandcamp profile for A Small Town On Pluto (Composed)</a>
       </p>
     </article>
     <article class="track">
       <h2>Dangerous Voyage</h2>
       <p class="by">HoliznaCC0 · Cinematic · 2:59</p>
-      <audio controls preload="none" src="../assets/music/dangerous-voyage.mp3">Your browser does not support audio playback. <a href="../assets/music/dangerous-voyage.mp3">Download the MP3</a>.</audio>
+      <audio controls preload="none" src="../assets/music/dangerous-voyage.mp3" aria-label="Play Dangerous Voyage">Your browser does not support audio playback. <a href="../assets/music/dangerous-voyage.mp3">Download the MP3</a>.</audio>
       <p class="links">
-        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>
-        <a href="https://freemusicarchive.org/music/holiznacc0/background-music/dangerous-voyage/">Source on Free Music Archive</a>
-        <a href="https://holiznacc0.bandcamp.com/">Composer site</a>
+        <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal license for Dangerous Voyage</a>
+        <a href="https://freemusicarchive.org/music/holiznacc0/background-music/dangerous-voyage/">Dangerous Voyage on Free Music Archive</a>
+        <a href="https://holiznacc0.bandcamp.com/">HoliznaCC0 Bandcamp profile for Dangerous Voyage</a>
       </p>
     </article>
   </main>
@@ -121,8 +126,18 @@
         <a href="../whats-new-1-1/">What’s new in 1.1</a>
         <a href="../support/">Support</a>
         <a href="../privacy/">Privacy</a>
+        <a href="../accessibility/">Accessibility</a>
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
         <a href="mailto:support@nimblcut.com">support@nimblcut.com</a>
+      </nav>
+      <nav class="use-nav" aria-label="Use cases">
+        <span>Use cases</span>
+        <a href="/condense-long-video/">Condense a long video</a>
+        <a href="/timelapse-from-video/">Turn a video into a timelapse</a>
+        <a href="/combine-videos-speed-up/">Combine clips and speed up</a>
+        <a href="/road-trip-timelapse/">Road trip timelapse</a>
+        <a href="/speed-up-video-ipad/">Speed up video on iPad</a>
+        <a href="/no-subscription-video-speed-editor/">No-subscription speed editor</a>
       </nav>
       <p>Made by Vid. This site does not use cookies, analytics or ad trackers.</p>
       <p>App Store is a service mark of Apple Inc.</p>

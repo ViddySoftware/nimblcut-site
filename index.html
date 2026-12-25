@@ -175,13 +175,18 @@
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="nav-bar">
     <div class="nav-inner">
       <a class="brand" href="./" aria-label="NimblCut home">
         <img class="brand-mark" src="assets/img/logo-phone.svg" alt="" width="21" height="30">
         <img class="brand-word" src="assets/img/wordmark.svg" alt="NimblCut" width="80" height="21">
       </a>
-      <nav class="nav-links" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary">
         <a href="#overview">Overview</a>
         <a href="#features">Features</a>
         <a href="#pricing">Pricing</a>
@@ -192,10 +197,10 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <section class="hero" id="overview">
       <a class="whats-new-banner reveal" href="whats-new-1-1/">What’s New in 1.1 <span class="muted"><span class="smartcuts-mark">Sm<span class="smartcuts-art">art</span>Cuts</span>, captions, presets, and 72 free songs</span> <span aria-hidden="true">→</span></a>
-      <div class="eyebrow reveal"><i></i> Free on iPhone &amp; iPad</div>
+      <div class="eyebrow reveal"><i aria-hidden="true"></i> Free on iPhone &amp; iPad</div>
       <h1 class="reveal" style="--d:.08s">Hours of footage. <span class="grad">Minutes</span> of video.</h1>
       <p class="sub reveal" style="--d:.16s">Pick a length. NimblCut condenses up to 20 long clips into one short video or timelapse, speeding up the slow parts and skipping the dull ones. On your iPhone or iPad, 100% on-device.</p>
       <div class="hero-cta reveal" style="--d:.24s">
@@ -204,18 +209,32 @@
       </div>
     </section>
 
-    <section class="video-scroll" id="video-scroll" aria-label="NimblCut preview video">
+    <section class="video-scroll" id="video-scroll" aria-labelledby="hero-video-title">
+      <h2 id="hero-video-title" class="sr-only">NimblCut preview video</h2>
       <div class="video-sticky">
         <div class="video-stage">
           <div class="video-glow" aria-hidden="true"></div>
           <div class="video-frame">
-            <video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/nimblcut-hero-poster.jpg" aria-label="NimblCut turning long footage into short videos on an iPhone">
+            <video id="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/nimblcut-hero-poster.jpg" aria-label="NimblCut preview: Capture at a construction site, then Share a sped-up living-room clip" aria-describedby="hero-video-desc">
               <source src="assets/nimblcut-hero-web.mp4" type="video/mp4">
+              <track kind="captions" src="assets/nimblcut-hero-web.vtt" srclang="en" label="English">
             </video>
+          </div>
+          <div class="video-ui">
+            <p class="video-caption" id="hero-video-caption" hidden>Instrumental music</p>
+            <div class="video-toolbar">
+              <button class="video-ctrl" id="hero-video-pause" type="button" aria-pressed="false">Pause preview video</button>
+              <button class="video-ctrl" id="hero-video-captions" type="button" aria-pressed="false">Show captions</button>
+            </div>
           </div>
         </div>
       </div>
     </section>
+
+    <details class="video-desc">
+      <summary>Video description</summary>
+      <p id="hero-video-desc">A looping preview with instrumental music. On-screen text reads “Capture…” while a person holds an iPhone at a construction site; the phone shows NimblCut’s Add videos screen with three clips. The scene then changes to a living room, the overlay reads “Share…”, and the phone shows a sped-up living-room preview with the Music screen and Funky Pop selected.</p>
+    </details>
 
     <div id="features"></div>
 
@@ -320,8 +339,8 @@
         <h2 class="reveal" style="--d:.06s">Room to work on iPad.</h2>
         <p class="lead reveal" style="--d:.12s">The same simple flow, stretched out on the big screen.</p>
         <div class="ipad-row">
-          <figure class="ipad reveal" style="--d:.1s" data-parallax="0.04"><img src="assets/img/ipad-02-music.webp" width="1100" height="1467" loading="lazy" alt="NimblCut Music on iPad"></figure>
-          <figure class="ipad reveal" style="--d:.22s" data-parallax="-0.03"><img src="assets/img/ipad-03-voiceover.webp" width="1100" height="1467" loading="lazy" alt="NimblCut recording a voiceover on iPad"></figure>
+          <figure class="ipad reveal" style="--d:.1s" data-parallax="0.04"><img src="assets/img/ipad-02-music.webp" width="1100" height="1467" loading="lazy" alt="NimblCut Music screen on iPad with Morning Coffee selected and a mountain road preview"></figure>
+          <figure class="ipad reveal" style="--d:.22s" data-parallax="-0.03"><img src="assets/img/ipad-03-voiceover.webp" width="1100" height="1467" loading="lazy" alt="NimblCut recording a voiceover on iPad over a mountain road preview"></figure>
         </div>
       </div>
     </section>
@@ -457,10 +476,11 @@
   <footer class="site-footer">
     <div class="wrap-wide">
       <nav aria-label="Footer">
-        <a href="./">Home</a>
+        <a href="./" aria-current="page">Home</a>
         <a href="whats-new-1-1/">What’s new in 1.1</a>
         <a href="support/">Support</a>
         <a href="privacy/">Privacy</a>
+        <a href="accessibility/">Accessibility</a>
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
         <a href="mailto:support@nimblcut.com">support@nimblcut.com</a>
       </nav>

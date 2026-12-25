@@ -132,13 +132,18 @@
   <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="nav-bar">
     <div class="nav-inner">
       <a class="brand" href="/" aria-label="NimblCut home">
         <img class="brand-mark" src="/assets/img/logo-phone.svg" alt="" width="21" height="30">
         <img class="brand-word" src="/assets/img/wordmark.svg" alt="NimblCut" width="80" height="21">
       </a>
-      <nav class="nav-links" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary">
         <a href="/#overview">Overview</a>
         <a href="/#features">Features</a>
         <a href="/#pricing">Pricing</a>
@@ -149,7 +154,7 @@
     </div>
   </header>
 
-  <main class="wrap use-page">
+  <main id="main-content" tabindex="-1" class="wrap use-page">
     <header class="use-hero">
       <p class="eyebrow"><i aria-hidden="true"></i> Free on iPhone &amp; iPad</p>
       <h1>A video speed editor with no subscription.</h1>
@@ -209,7 +214,7 @@
 
     <section id="free-vs-pro">
       <h2>What’s free, and what does NimblCut Pro add?</h2>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-label="Free and Pro comparison">
         <table>
           <thead>
           <tr>
@@ -307,6 +312,7 @@
         <a href="/whats-new-1-1/">What’s new in 1.1</a>
         <a href="/support/">Support</a>
         <a href="/privacy/">Privacy</a>
+        <a href="/accessibility/">Accessibility</a>
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
         <a href="mailto:support@nimblcut.com">support@nimblcut.com</a>
       </nav>
@@ -317,7 +323,7 @@
         <a href="/combine-videos-speed-up/">Combine clips and speed up</a>
         <a href="/road-trip-timelapse/">Road trip timelapse</a>
         <a href="/speed-up-video-ipad/">Speed up video on iPad</a>
-        <a href="/no-subscription-video-speed-editor/">No-subscription speed editor</a>
+        <a href="/no-subscription-video-speed-editor/" aria-current="page">No-subscription speed editor</a>
       </nav>
       <p>Made by Vid. This site does not use cookies, analytics or ad trackers.</p>
       <p>App Store is a service mark of Apple Inc.</p>

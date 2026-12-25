@@ -141,24 +141,29 @@
   <link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="nav-bar">
     <div class="nav-inner">
       <a class="brand" href="../" aria-label="NimblCut home">
         <img class="brand-mark" src="../assets/img/logo-phone.svg" alt="" width="21" height="30">
         <img class="brand-word" src="../assets/img/wordmark.svg" alt="NimblCut" width="80" height="21">
       </a>
-      <nav class="nav-links" aria-label="Primary">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary">
         <a href="../#overview">Overview</a>
         <a href="../#features">Features</a>
         <a href="../#pricing">Pricing</a>
         <a href="../whats-new-1-1/">What’s new</a>
-        <a href="../support/">Support</a>
+        <a href="../support/" aria-current="page">Support</a>
       </nav>
       <a class="btn-pill" href="https://apps.apple.com/app/id6843826535" data-download>Download</a>
     </div>
   </header>
 
-  <main class="wrap">
+  <main id="main-content" tabindex="-1" class="wrap">
     <h1>NimblCut Support</h1>
     <p class="lede">Contact: <a href="mailto:support@nimblcut.com">support@nimblcut.com</a></p>
     <p>NimblCut is a video editor for iPhone and iPad. It turns long footage into a short video at a length you choose. All processing stays on your device. There is no account. For the latest features, see <a href="../whats-new-1-1/">What’s new in 1.1</a>. To speed up footage you already shot, see how to <a href="/timelapse-from-video/">turn a video into a timelapse</a>.</p>
@@ -223,8 +228,9 @@
       <nav aria-label="Footer">
         <a href="../">Home</a>
         <a href="../whats-new-1-1/">What’s new in 1.1</a>
-        <a href="../support/">Support</a>
+        <a href="../support/" aria-current="page">Support</a>
         <a href="../privacy/">Privacy</a>
+        <a href="../accessibility/">Accessibility</a>
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a>
         <a href="mailto:support@nimblcut.com">support@nimblcut.com</a>
       </nav>
