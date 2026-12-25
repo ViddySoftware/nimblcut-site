@@ -35,19 +35,58 @@
   window.addEventListener("resize", onScroll);
   update();
 
-  /* Play only while visible */
+  /* Play only while visible; honor Pause and reduced motion */
+  var pauseBtn = document.getElementById("hero-video-pause");
+  var captionsBtn = document.getElementById("hero-video-captions");
+  var captionEl = document.getElementById("hero-video-caption");
+  var userPaused = !!reduce;
+  function syncPauseBtn() {
+    if (!pauseBtn || !video) return;
+    var paused = video.paused;
+    pauseBtn.setAttribute("aria-pressed", paused ? "true" : "false");
+    pauseBtn.textContent = paused ? "Play preview video" : "Pause preview video";
+  }
+  function setCaptions(on) {
+    if (video && video.textTracks && video.textTracks[0]) {
+      video.textTracks[0].mode = on ? "hidden" : "disabled";
+    }
+    if (captionEl) captionEl.hidden = !on;
+    if (captionsBtn) {
+      captionsBtn.setAttribute("aria-pressed", on ? "true" : "false");
+      captionsBtn.textContent = on ? "Hide captions" : "Show captions";
+    }
+  }
   if (video) {
+    video.addEventListener("play", syncPauseBtn);
+    video.addEventListener("pause", syncPauseBtn);
     if (reduce) {
       video.removeAttribute("autoplay"); video.pause();
       video.setAttribute("controls", "");
     } else if ("IntersectionObserver" in window) {
       new IntersectionObserver(function (entries) {
         entries.forEach(function (en) {
+          if (userPaused) return;
           if (en.isIntersecting) { var pr = video.play(); if (pr && pr.catch) pr.catch(function () {}); }
           else video.pause();
         });
       }, { threshold: 0.05 }).observe(video);
     }
+    if (pauseBtn) {
+      pauseBtn.addEventListener("click", function () {
+        if (video.paused) { userPaused = false; var pr = video.play(); if (pr && pr.catch) pr.catch(function () {}); }
+        else { userPaused = true; video.pause(); }
+        syncPauseBtn();
+      });
+    }
+    if (captionsBtn) {
+      captionsBtn.addEventListener("click", function () {
+        var on = captionsBtn.getAttribute("aria-pressed") !== "true";
+        setCaptions(on);
+      });
+    }
+    video.addEventListener("loadedmetadata", function () { setCaptions(false); syncPauseBtn(); });
+    setCaptions(false);
+    syncPauseBtn();
   }
 
   /* Gentle parallax on phones */
