@@ -37,24 +37,12 @@
 
   /* Play only while visible; honor Pause and reduced motion */
   var pauseBtn = document.getElementById("hero-video-pause");
-  var captionsBtn = document.getElementById("hero-video-captions");
-  var captionEl = document.getElementById("hero-video-caption");
   var userPaused = !!reduce;
   function syncPauseBtn() {
     if (!pauseBtn || !video) return;
     var paused = video.paused;
-    pauseBtn.setAttribute("aria-pressed", paused ? "true" : "false");
-    pauseBtn.textContent = paused ? "Play preview video" : "Pause preview video";
-  }
-  function setCaptions(on) {
-    if (video && video.textTracks && video.textTracks[0]) {
-      video.textTracks[0].mode = on ? "hidden" : "disabled";
-    }
-    if (captionEl) captionEl.hidden = !on;
-    if (captionsBtn) {
-      captionsBtn.setAttribute("aria-pressed", on ? "true" : "false");
-      captionsBtn.textContent = on ? "Hide captions" : "Show captions";
-    }
+    pauseBtn.setAttribute("aria-label", paused ? "Play preview video" : "Pause preview video");
+    pauseBtn.classList.toggle("is-paused", paused);
   }
   if (video) {
     video.addEventListener("play", syncPauseBtn);
@@ -78,14 +66,7 @@
         syncPauseBtn();
       });
     }
-    if (captionsBtn) {
-      captionsBtn.addEventListener("click", function () {
-        var on = captionsBtn.getAttribute("aria-pressed") !== "true";
-        setCaptions(on);
-      });
-    }
-    video.addEventListener("loadedmetadata", function () { setCaptions(false); syncPauseBtn(); });
-    setCaptions(false);
+    video.addEventListener("loadedmetadata", syncPauseBtn);
     syncPauseBtn();
   }
 
